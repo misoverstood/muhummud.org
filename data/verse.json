@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-29",
-  "verse_key": "2:71",
+  "date": "2026-11-30",
+  "verse_key": "2:72",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 71,
-  "position": 78,
+  "ayah": 72,
+  "position": 79,
   "total": 6236,
-  "arabic": "قَالَ اِنَّهٗ يَقُوۡلُ اِنَّهَا بَقَرَةٌ لَّا ذَلُوۡلٌ تُثِيۡرُ الۡاَرۡضَ وَلَا تَسۡقِى الۡحَـرۡثَ ​ۚ مُسَلَّمَةٌ لَّا شِيَةَ فِيۡهَا ​ؕ قَالُوا الۡـٰٔـنَ جِئۡتَ بِالۡحَـقِّ​ؕ فَذَبَحُوۡهَا وَمَا كَادُوۡا يَفۡعَلُوۡنَ‏",
+  "arabic": "وَ اِذۡ قَتَلۡتُمۡ نَفۡسًا فَادّٰرَءۡتُمۡ فِيۡهَا ​ؕ وَاللّٰهُ مُخۡرِجٌ مَّا كُنۡتُمۡ تَكۡتُمُوۡنَۚ‏",
   "script": "indopak",
-  "translation": "He said, “He says that it should be a cow which is not tractable for tilling the soil or in watering the fields, (and it should be) sound and without blemish.” They said, “Now, you have come up with the right description.” Then they slaughtered her, although it appeared that they would not do it.",
+  "translation": "And when you killed a man, and started putting the blame for it on one another, while Allah was to bring forth what you were holding back.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-11-29T13:30:19+00:00"
+  "generated_at": "2026-11-30T15:40:16+00:00"
 }

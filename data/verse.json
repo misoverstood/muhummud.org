@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-30",
-  "verse_key": "2:72",
+  "date": "2026-12-01",
+  "verse_key": "2:73",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 72,
-  "position": 79,
+  "ayah": 73,
+  "position": 80,
   "total": 6236,
-  "arabic": "وَ اِذۡ قَتَلۡتُمۡ نَفۡسًا فَادّٰرَءۡتُمۡ فِيۡهَا ​ؕ وَاللّٰهُ مُخۡرِجٌ مَّا كُنۡتُمۡ تَكۡتُمُوۡنَۚ‏",
+  "arabic": "فَقُلۡنَا اضۡرِبُوۡهُ بِبَعۡضِهَا ​ؕ كَذٰلِكَ يُحۡىِ اللّٰهُ الۡمَوۡتٰى ۙ وَيُرِيۡکُمۡ اٰيٰتِهٖ لَعَلَّكُمۡ تَعۡقِلُوۡنَ‏",
   "script": "indopak",
-  "translation": "And when you killed a man, and started putting the blame for it on one another, while Allah was to bring forth what you were holding back.",
+  "translation": "So, We said, “Strike him with a part of it.” This is how Allah revives the dead; and He shows you His signs, so that you may understand.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-11-30T15:40:16+00:00"
+  "generated_at": "2026-12-01T22:47:43+00:00"
 }

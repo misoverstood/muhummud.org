@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-03",
-  "verse_key": "2:75",
+  "date": "2026-12-04",
+  "verse_key": "2:76",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 75,
-  "position": 82,
+  "ayah": 76,
+  "position": 83,
   "total": 6236,
-  "arabic": "اَفَتَطۡمَعُوۡنَ اَنۡ يُّؤۡمِنُوۡا لَـكُمۡ وَقَدۡ كَانَ فَرِيۡقٌ مِّنۡهُمۡ يَسۡمَعُوۡنَ کَلَامَ اللّٰهِ ثُمَّ يُحَرِّفُوۡنَهٗ مِنۡۢ بَعۡدِ مَا عَقَلُوۡهُ وَهُمۡ يَعۡلَمُوۡنَ‏",
+  "arabic": "وَاِذَا لَـقُوۡا الَّذِيۡنَ اٰمَنُوۡا قَالُوۡآ اٰمَنَّا  ۖۚ وَاِذَا خَلَا بَعۡضُهُمۡ اِلٰى بَعۡضٍ قَالُوۡآ اَ تُحَدِّثُوۡنَهُمۡ بِمَا فَتَحَ اللّٰهُ عَلَيۡكُمۡ لِيُحَآجُّوۡكُمۡ بِهٖ عِنۡدَ رَبِّكُمۡ​ؕ اَفَلَا تَعۡقِلُوۡنَ‏",
   "script": "indopak",
-  "translation": "(O Muslims) do you still fancy that they will believe you, although a group of them used to hear the word of Allah, and then, having understood it, used to distort it knowingly?",
+  "translation": "When they meet those who believe, they say, “We believe.” But when some of them meet others in private, they say, “Do you tell them (the Muslims) what Allah has disclosed to you so that they may thereby argue against you before your Lord? Will you, then, not use reason?”",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-03T05:15:08+00:00"
+  "generated_at": "2026-12-04T05:19:15+00:00"
 }

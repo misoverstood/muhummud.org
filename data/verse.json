@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-04",
-  "verse_key": "2:76",
+  "date": "2026-12-05",
+  "verse_key": "2:77",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 76,
-  "position": 83,
+  "ayah": 77,
+  "position": 84,
   "total": 6236,
-  "arabic": "وَاِذَا لَـقُوۡا الَّذِيۡنَ اٰمَنُوۡا قَالُوۡآ اٰمَنَّا  ۖۚ وَاِذَا خَلَا بَعۡضُهُمۡ اِلٰى بَعۡضٍ قَالُوۡآ اَ تُحَدِّثُوۡنَهُمۡ بِمَا فَتَحَ اللّٰهُ عَلَيۡكُمۡ لِيُحَآجُّوۡكُمۡ بِهٖ عِنۡدَ رَبِّكُمۡ​ؕ اَفَلَا تَعۡقِلُوۡنَ‏",
+  "arabic": "اَوَلَا يَعۡلَمُوۡنَ اَنَّ اللّٰهَ يَعۡلَمُ مَا يُسِرُّوۡنَ وَمَا يُعۡلِنُوۡنَ‏ ﻿﻿",
   "script": "indopak",
-  "translation": "When they meet those who believe, they say, “We believe.” But when some of them meet others in private, they say, “Do you tell them (the Muslims) what Allah has disclosed to you so that they may thereby argue against you before your Lord? Will you, then, not use reason?”",
+  "translation": "Are they not aware that Allah knows what they conceal and what they reveal?",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-04T05:19:15+00:00"
+  "generated_at": "2026-12-05T13:28:27+00:00"
 }

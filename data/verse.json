@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-05",
-  "verse_key": "2:77",
+  "date": "2026-12-06",
+  "verse_key": "2:78",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 77,
-  "position": 84,
+  "ayah": 78,
+  "position": 85,
   "total": 6236,
-  "arabic": "اَوَلَا يَعۡلَمُوۡنَ اَنَّ اللّٰهَ يَعۡلَمُ مَا يُسِرُّوۡنَ وَمَا يُعۡلِنُوۡنَ‏ ﻿﻿",
+  "arabic": "وَ مِنۡهُمۡ اُمِّيُّوۡنَ لَا يَعۡلَمُوۡنَ الۡكِتٰبَ اِلَّاۤ اَمَانِىَّ وَاِنۡ هُمۡ اِلَّا يَظُنُّوۡنَ‏",
   "script": "indopak",
-  "translation": "Are they not aware that Allah knows what they conceal and what they reveal?",
+  "translation": "And some among them are illiterate who have no knowledge of the Book, but have some fancies and do nothing but conjecture.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-05T13:28:27+00:00"
+  "generated_at": "2026-12-06T13:39:01+00:00"
 }

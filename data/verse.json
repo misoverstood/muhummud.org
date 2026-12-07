@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-06",
-  "verse_key": "2:78",
+  "date": "2026-12-07",
+  "verse_key": "2:79",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 78,
-  "position": 85,
+  "ayah": 79,
+  "position": 86,
   "total": 6236,
-  "arabic": "وَ مِنۡهُمۡ اُمِّيُّوۡنَ لَا يَعۡلَمُوۡنَ الۡكِتٰبَ اِلَّاۤ اَمَانِىَّ وَاِنۡ هُمۡ اِلَّا يَظُنُّوۡنَ‏",
+  "arabic": "فَوَيۡلٌ لِّلَّذِيۡنَ يَكۡتُبُوۡنَ الۡكِتٰبَ بِاَيۡدِيۡهِمۡ ثُمَّ يَقُوۡلُوۡنَ هٰذَا مِنۡ عِنۡدِ اللّٰهِ لِيَشۡتَرُوۡا بِهٖ ثَمَنًا قَلِيۡلًا ؕ فَوَيۡلٌ لَّهُمۡ مِّمَّا کَتَبَتۡ اَيۡدِيۡهِمۡ وَوَيۡلٌ لَّهُمۡ مِّمَّا يَكۡسِبُوۡنَ‏",
   "script": "indopak",
-  "translation": "And some among them are illiterate who have no knowledge of the Book, but have some fancies and do nothing but conjecture.",
+  "translation": "So, woe to those who write the Book with their hands and then say, “This is from Allah”, so that they may gain thereby a trifling price. Then, woe to them for what their hands have written, and woe to them for what they earn.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-06T13:39:01+00:00"
+  "generated_at": "2026-12-07T15:38:46+00:00"
 }

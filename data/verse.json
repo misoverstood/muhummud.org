@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-09",
-  "verse_key": "2:81",
+  "date": "2026-12-10",
+  "verse_key": "2:82",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 81,
-  "position": 88,
+  "ayah": 82,
+  "position": 89,
   "total": 6236,
-  "arabic": "بَلٰى مَنۡ كَسَبَ سَيِّئَةً وَّاَحَاطَتۡ بِهٖ خَطِيْۤـــَٔتُهٗ فَاُولٰٓٮِٕكَ اَصۡحٰبُ النَّارِ​​ۚ هُمۡ فِيۡهَا خٰلِدُوۡنَ‏",
+  "arabic": "وَالَّذِيۡنَ اٰمَنُوۡا وَعَمِلُوا الصّٰلِحٰتِ اُولٰٓٮِٕكَ اَصۡحٰبُ الۡجَـنَّةِ ​​ۚ هُمۡ فِيۡهَا خٰلِدُوۡنَ‏",
   "script": "indopak",
-  "translation": "Why not? Those who commit evil and are besieged by their sins, those are people of the Fire - there they shall live forever.",
+  "translation": "As for those who believe, and do good deeds, they are the people of Paradise - there they will live forever.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-09T17:59:39+00:00"
+  "generated_at": "2026-12-10T19:50:11+00:00"
 }

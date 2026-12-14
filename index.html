@@ -107,7 +107,7 @@
 
   <p id="salah">Loading prayer times…</p>
 
-  <p>Today's verse is <b><u id="ref" class="pending">…</u></b>, <span id="surah">…</span>.</p>
+  <p><span id="verse-lead">Today's verse is</span> <b><u id="ref" class="pending">…</u></b>, <span id="surah">…</span>.</p>
   <p class="verse-ar" id="ar"></p>
   <p class="verse-en" id="en"></p>
   <p class="source" id="src"></p>
@@ -132,6 +132,7 @@
     const g = t => p.find(x => x.type === t).value;
     return `${g("day")}-${g("month")}-${g("year")}`;
   };
+  const torontoISO = d => torontoDMY(d).split("-").reverse().join("-");
   const PRAYERS = ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"];
 
   // Clock
@@ -189,9 +190,22 @@
     set("temp", `${cur}°C, with a high of ${hi}° and a low of ${lo}°`);
   } catch (e) { set("temp", "unavailable"); }
 
-  // Verse of the day, written by the GitHub Action.
+  // Verse of the day, written by the GitHub Action: today's at the top level, tomorrow's
+  // under "next" (written a day early, since GitHub's scheduled runs often land hours late).
   try {
-    const v = await (await fetch("data/verse.json", { cache: "no-store" })).json();
+    const r = await fetch("data/verse.json", { cache: "no-store" });
+    if (!r.ok) throw new Error(`verse.json ${r.status}`);
+    const data = await r.json();
+    const todayISO = torontoISO(now());
+    const entries = [data, data.next].filter(e => e && e.date && e.verse_key);
+    let v = entries.find(e => e.date === todayISO);
+    if (!v) {
+      // Never call an older verse today's: name the day it was for.
+      v = entries.filter(e => e.date < todayISO).sort((a, b) => b.date.localeCompare(a.date))[0];
+      if (!v) throw new Error("no usable verse");
+      const day = new Date(`${v.date}T12:00:00Z`).toLocaleDateString("en-CA", { month: "long", day: "numeric", timeZone: "UTC" });
+      $("verse-lead").textContent = `The most recent verse, from ${day}, is`;
+    }
     set("ref", `${v.surah.name_simple} ${v.verse_key}`);
     $("surah").textContent = `${v.surah.translated_name} (${v.surah.name_arabic})`;
     $("ar").textContent = v.arabic;

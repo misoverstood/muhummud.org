@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-14",
-  "verse_key": "2:86",
+  "date": "2026-12-15",
+  "verse_key": "2:87",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 86,
-  "position": 93,
+  "ayah": 87,
+  "position": 94,
   "total": 6236,
-  "arabic": "اُولٰٓٮِٕكَ الَّذِيۡنَ اشۡتَرَوُا الۡحَيٰوةَ الدُّنۡيَا بِالۡاٰخِرَةِ​ فَلَا يُخَفَّفُ عَنۡهُمُ الۡعَذَابُ وَلَا هُمۡ يُنۡصَرُوۡنَ‏",
+  "arabic": "وَ لَقَدۡ اٰتَيۡنَا مُوۡسَى الۡكِتٰبَ وَقَفَّيۡنَا مِنۡۢ بَعۡدِهٖ بِالرُّسُلِ​ وَاٰتَيۡنَا عِيۡسَى ابۡنَ مَرۡيَمَ الۡبَيِّنٰتِ وَاَيَّدۡنٰهُ بِرُوۡحِ الۡقُدُسِ​ؕ اَفَكُلَّمَا جَآءَكُمۡ رَسُوۡلٌۢ بِمَا لَا تَهۡوٰٓى اَنۡفُسُكُمُ اسۡتَكۡبَرۡتُمۡ​ۚ فَفَرِيۡقًا كَذَّبۡتُمۡ وَفَرِيۡقًا تَقۡتُلُوۡنَ‏",
   "script": "indopak",
-  "translation": "Those are the ones who bought the worldly life at the cost of the Hereafter. So, punishment shall not be lightened for them, nor shall they be helped.",
+  "translation": "Indeed, We gave Mūsā the Book, and after him We sent messengers, one following the other; and We gave clear signs to ‘Īsā, the son of Maryam (Jesus, the son of Mary), and supported him with the Holy Spirit. Then, how is it that every time a prophet came to you with what does not meet your desires, you grew arrogant? So, you gave the lie to a group (of the messengers) and killed others.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-14T01:35:04+00:00",
+  "generated_at": "2026-12-14T21:05:59+00:00",
   "next": {
-    "date": "2026-12-15",
-    "verse_key": "2:87",
+    "date": "2026-12-16",
+    "verse_key": "2:88",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 87,
-    "position": 94,
+    "ayah": 88,
+    "position": 95,
     "total": 6236,
-    "arabic": "وَ لَقَدۡ اٰتَيۡنَا مُوۡسَى الۡكِتٰبَ وَقَفَّيۡنَا مِنۡۢ بَعۡدِهٖ بِالرُّسُلِ​ وَاٰتَيۡنَا عِيۡسَى ابۡنَ مَرۡيَمَ الۡبَيِّنٰتِ وَاَيَّدۡنٰهُ بِرُوۡحِ الۡقُدُسِ​ؕ اَفَكُلَّمَا جَآءَكُمۡ رَسُوۡلٌۢ بِمَا لَا تَهۡوٰٓى اَنۡفُسُكُمُ اسۡتَكۡبَرۡتُمۡ​ۚ فَفَرِيۡقًا كَذَّبۡتُمۡ وَفَرِيۡقًا تَقۡتُلُوۡنَ‏",
+    "arabic": "وَقَالُوۡا قُلُوۡبُنَا غُلۡفٌ​ؕ بَل لَّعَنَهُمُ اللّٰهُ بِكُفۡرِهِمۡ فَقَلِيۡلًا مَّا يُؤۡمِنُوۡنَ‏",
     "script": "indopak",
-    "translation": "Indeed, We gave Mūsā the Book, and after him We sent messengers, one following the other; and We gave clear signs to ‘Īsā, the son of Maryam (Jesus, the son of Mary), and supported him with the Holy Spirit. Then, how is it that every time a prophet came to you with what does not meet your desires, you grew arrogant? So, you gave the lie to a group (of the messengers) and killed others.",
+    "translation": "And they said, “Our hearts are veiled.” Rather, Allah has cast damnation upon them for their disbelief. So, they believe just in very little things",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-14T21:05:59+00:00"
+    "generated_at": "2026-12-15T06:52:07+00:00"
   }
 }

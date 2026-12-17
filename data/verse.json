@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-16",
-  "verse_key": "2:88",
+  "date": "2026-12-17",
+  "verse_key": "2:89",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 88,
-  "position": 95,
+  "ayah": 89,
+  "position": 96,
   "total": 6236,
-  "arabic": "وَقَالُوۡا قُلُوۡبُنَا غُلۡفٌ​ؕ بَل لَّعَنَهُمُ اللّٰهُ بِكُفۡرِهِمۡ فَقَلِيۡلًا مَّا يُؤۡمِنُوۡنَ‏",
+  "arabic": "وَلَمَّا جَآءَهُمۡ كِتٰبٌ مِّنۡ عِنۡدِ اللّٰهِ مُصَدِّقٌ لِّمَا مَعَهُمۡۙ وَكَانُوۡا مِنۡ قَبۡلُ يَسۡتَفۡتِحُوۡنَ عَلَى الَّذِيۡنَ كَفَرُوۡا  ​ۖۚ فَلَمَّا جَآءَهُمۡ مَّا عَرَفُوۡا کَفَرُوۡا بِهٖ​ فَلَعۡنَةُ اللّٰهِ عَلَى الۡكٰفِرِيۡنَ‏ ﻿﻿",
   "script": "indopak",
-  "translation": "And they said, “Our hearts are veiled.” Rather, Allah has cast damnation upon them for their disbelief. So, they believe just in very little things",
+  "translation": "And when there came to them a Book from Allah, which confirms what was with them,- while earlier, they used to seek help against those who disbelieved, - yet when there came to them that which they did recognize, they denied it. So the curse of Allah is upon the disbelievers.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-15T06:52:07+00:00",
+  "generated_at": "2026-12-16T15:27:59+00:00",
   "next": {
-    "date": "2026-12-17",
-    "verse_key": "2:89",
+    "date": "2026-12-18",
+    "verse_key": "2:90",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 89,
-    "position": 96,
+    "ayah": 90,
+    "position": 97,
     "total": 6236,
-    "arabic": "وَلَمَّا جَآءَهُمۡ كِتٰبٌ مِّنۡ عِنۡدِ اللّٰهِ مُصَدِّقٌ لِّمَا مَعَهُمۡۙ وَكَانُوۡا مِنۡ قَبۡلُ يَسۡتَفۡتِحُوۡنَ عَلَى الَّذِيۡنَ كَفَرُوۡا  ​ۖۚ فَلَمَّا جَآءَهُمۡ مَّا عَرَفُوۡا کَفَرُوۡا بِهٖ​ فَلَعۡنَةُ اللّٰهِ عَلَى الۡكٰفِرِيۡنَ‏ ﻿﻿",
+    "arabic": "بِئۡسَمَا اشۡتَرَوۡا بِهٖۤ اَنۡفُسَهُمۡ اَنۡ يَّڪۡفُرُوۡا بِمَآ اَنۡزَلَ اللّٰهُ بَغۡيًا اَنۡ يُّنَزِّلَ اللّٰهُ مِنۡ فَضۡلِهٖ عَلٰى مَنۡ يَّشَآءُ مِنۡ عِبَادِهٖ​ۚ فَبَآءُوۡ بِغَضَبٍ عَلٰى غَضَبٍ​ؕ وَلِلۡكٰفِرِيۡنَ عَذَابٌ مُّهِيۡنٌ‏ ﻿﻿",
     "script": "indopak",
-    "translation": "And when there came to them a Book from Allah, which confirms what was with them,- while earlier, they used to seek help against those who disbelieved, - yet when there came to them that which they did recognize, they denied it. So the curse of Allah is upon the disbelievers.",
+    "translation": "Vile is that for which they have sold out their selves: that they should deny what Allah has revealed, grudging that Allah should send down some of His bounty to whomsoever He wills from among His servants. So, they came out with wrath upon wrath. And for the unbelievers, there is humiliating punishment.",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-16T15:27:59+00:00"
+    "generated_at": "2026-12-17T11:02:25+00:00"
   }
 }

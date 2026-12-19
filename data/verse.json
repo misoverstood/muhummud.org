@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-18",
-  "verse_key": "2:90",
+  "date": "2026-12-19",
+  "verse_key": "2:91",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 90,
-  "position": 97,
+  "ayah": 91,
+  "position": 98,
   "total": 6236,
-  "arabic": "بِئۡسَمَا اشۡتَرَوۡا بِهٖۤ اَنۡفُسَهُمۡ اَنۡ يَّڪۡفُرُوۡا بِمَآ اَنۡزَلَ اللّٰهُ بَغۡيًا اَنۡ يُّنَزِّلَ اللّٰهُ مِنۡ فَضۡلِهٖ عَلٰى مَنۡ يَّشَآءُ مِنۡ عِبَادِهٖ​ۚ فَبَآءُوۡ بِغَضَبٍ عَلٰى غَضَبٍ​ؕ وَلِلۡكٰفِرِيۡنَ عَذَابٌ مُّهِيۡنٌ‏ ﻿﻿",
+  "arabic": "وَاِذَا قِيۡلَ لَهُمۡ اٰمِنُوۡا بِمَآ اَنۡزَلَ اللّٰهُ قَالُوۡا نُؤۡمِنُ بِمَآ اُنۡزِلَ عَلَيۡنَا وَيَكۡفُرُوۡنَ بِمَا وَرَآءَهٗ وَهُوَ الۡحَـقُّ مُصَدِّقًا لِّمَا مَعَهُمۡ​ؕ قُلۡ فَلِمَ تَقۡتُلُوۡنَ اَنۡـــۢبِيَآءَ اللّٰهِ مِنۡ قَبۡلُ اِنۡ كُنۡتُمۡ مُّؤۡمِنِيۡنَ‏",
   "script": "indopak",
-  "translation": "Vile is that for which they have sold out their selves: that they should deny what Allah has revealed, grudging that Allah should send down some of His bounty to whomsoever He wills from among His servants. So, they came out with wrath upon wrath. And for the unbelievers, there is humiliating punishment.",
+  "translation": "When it is said to them, “Believe in what Allah has revealed,” they say, “We believe in what has been revealed to us” - and they deny what is beyond it, whereas that is the truth which confirms what is with them. Say, “Why then have you been slaying the prophets of Allah earlier, if you were believers?”",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-17T11:02:25+00:00",
+  "generated_at": "2026-12-18T10:38:01+00:00",
   "next": {
-    "date": "2026-12-19",
-    "verse_key": "2:91",
+    "date": "2026-12-20",
+    "verse_key": "2:92",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 91,
-    "position": 98,
+    "ayah": 92,
+    "position": 99,
     "total": 6236,
-    "arabic": "وَاِذَا قِيۡلَ لَهُمۡ اٰمِنُوۡا بِمَآ اَنۡزَلَ اللّٰهُ قَالُوۡا نُؤۡمِنُ بِمَآ اُنۡزِلَ عَلَيۡنَا وَيَكۡفُرُوۡنَ بِمَا وَرَآءَهٗ وَهُوَ الۡحَـقُّ مُصَدِّقًا لِّمَا مَعَهُمۡ​ؕ قُلۡ فَلِمَ تَقۡتُلُوۡنَ اَنۡـــۢبِيَآءَ اللّٰهِ مِنۡ قَبۡلُ اِنۡ كُنۡتُمۡ مُّؤۡمِنِيۡنَ‏",
+    "arabic": "وَلَقَدۡ جَآءَکُمۡ مُّوۡسٰى بِالۡبَيِّنٰتِ ثُمَّ اتَّخَذۡتُمُ الۡعِجۡلَ مِنۡۢ بَعۡدِهٖ وَاَنۡـتُمۡ ظٰلِمُوۡنَ‏",
     "script": "indopak",
-    "translation": "When it is said to them, “Believe in what Allah has revealed,” they say, “We believe in what has been revealed to us” - and they deny what is beyond it, whereas that is the truth which confirms what is with them. Say, “Why then have you been slaying the prophets of Allah earlier, if you were believers?”",
+    "translation": "And certainly Mūsā came to you with clear signs, then you adopted the calf (as god) after his departure (to the mount of Tūr) - and you were transgressors.",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-18T10:38:01+00:00"
+    "generated_at": "2026-12-19T10:07:48+00:00"
   }
 }

@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-21",
-  "verse_key": "2:93",
+  "date": "2026-12-22",
+  "verse_key": "2:94",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 93,
-  "position": 100,
+  "ayah": 94,
+  "position": 101,
   "total": 6236,
-  "arabic": "وَاِذۡ اَخَذۡنَا مِيۡثَاقَكُمۡ وَرَفَعۡنَا فَوۡقَکُمُ الطُّوۡرَ ؕ خُذُوۡا مَآ اٰتَيۡنٰکُمۡ بِقُوَّةٍ وَّاسۡمَعُوۡا ​ ؕ قَالُوۡا سَمِعۡنَا وَعَصَيۡنَا  وَاُشۡرِبُوۡا فِىۡ قُلُوۡبِهِمُ الۡعِجۡلَ بِکُفۡرِهِمۡ ​ؕ قُلۡ بِئۡسَمَا يَاۡمُرُکُمۡ بِهٖۤ اِيۡمَانُكُمۡ اِنۡ كُنۡتُمۡ مُّؤۡمِنِيۡنَ‏",
+  "arabic": "قُلۡ اِنۡ كَانَتۡ لَـکُمُ الدَّارُ الۡاٰخِرَةُ عِنۡدَ اللّٰهِ خَالِصَةً مِّنۡ دُوۡنِ النَّاسِ فَتَمَنَّوُا الۡمَوۡتَ اِنۡ کُنۡتُمۡ صٰدِقِيۡنَ‏",
   "script": "indopak",
-  "translation": "And when We took a pledge from you, and raised high the (mount of) Tūr above you: “Hold fast to what We have given you, and listen”! They said, “We have heard and disobeyed.” And, on account of their denial, they were soaked with love for the calf in their hearts. Say: “Evil is that which your faith enjoins upon you, if you are believers.”",
+  "translation": "Say: “If the Last Abode near Allah is purely for you, to the exclusion of all people, then make a wish for death, if you are true.”",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-20T10:13:51+00:00",
+  "generated_at": "2026-12-21T11:57:35+00:00",
   "next": {
-    "date": "2026-12-22",
-    "verse_key": "2:94",
+    "date": "2026-12-23",
+    "verse_key": "2:95",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 94,
-    "position": 101,
+    "ayah": 95,
+    "position": 102,
     "total": 6236,
-    "arabic": "قُلۡ اِنۡ كَانَتۡ لَـکُمُ الدَّارُ الۡاٰخِرَةُ عِنۡدَ اللّٰهِ خَالِصَةً مِّنۡ دُوۡنِ النَّاسِ فَتَمَنَّوُا الۡمَوۡتَ اِنۡ کُنۡتُمۡ صٰدِقِيۡنَ‏",
+    "arabic": "وَ لَنۡ يَّتَمَنَّوۡهُ اَبَدًاۢ بِمَا قَدَّمَتۡ اَيۡدِيۡهِمۡ​ؕ وَاللّٰهُ عَلِيۡمٌۢ بِالظّٰلِمِيۡنَ‏",
     "script": "indopak",
-    "translation": "Say: “If the Last Abode near Allah is purely for you, to the exclusion of all people, then make a wish for death, if you are true.”",
+    "translation": "But they will never wish for it because of what their hands have sent ahead. Allah is All-Aware of the unjust.",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-21T11:57:35+00:00"
+    "generated_at": "2026-12-22T11:44:27+00:00"
   }
 }

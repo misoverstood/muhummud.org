@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-22",
-  "verse_key": "2:94",
+  "date": "2026-12-23",
+  "verse_key": "2:95",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 94,
-  "position": 101,
+  "ayah": 95,
+  "position": 102,
   "total": 6236,
-  "arabic": "قُلۡ اِنۡ كَانَتۡ لَـکُمُ الدَّارُ الۡاٰخِرَةُ عِنۡدَ اللّٰهِ خَالِصَةً مِّنۡ دُوۡنِ النَّاسِ فَتَمَنَّوُا الۡمَوۡتَ اِنۡ کُنۡتُمۡ صٰدِقِيۡنَ‏",
+  "arabic": "وَ لَنۡ يَّتَمَنَّوۡهُ اَبَدًاۢ بِمَا قَدَّمَتۡ اَيۡدِيۡهِمۡ​ؕ وَاللّٰهُ عَلِيۡمٌۢ بِالظّٰلِمِيۡنَ‏",
   "script": "indopak",
-  "translation": "Say: “If the Last Abode near Allah is purely for you, to the exclusion of all people, then make a wish for death, if you are true.”",
+  "translation": "But they will never wish for it because of what their hands have sent ahead. Allah is All-Aware of the unjust.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-21T11:57:35+00:00",
+  "generated_at": "2026-12-22T11:44:27+00:00",
   "next": {
-    "date": "2026-12-23",
-    "verse_key": "2:95",
+    "date": "2026-12-24",
+    "verse_key": "2:96",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 95,
-    "position": 102,
+    "ayah": 96,
+    "position": 103,
     "total": 6236,
-    "arabic": "وَ لَنۡ يَّتَمَنَّوۡهُ اَبَدًاۢ بِمَا قَدَّمَتۡ اَيۡدِيۡهِمۡ​ؕ وَاللّٰهُ عَلِيۡمٌۢ بِالظّٰلِمِيۡنَ‏",
+    "arabic": "وَلَتَجِدَنَّهُمۡ اَحۡرَصَ النَّاسِ عَلٰى حَيٰوةٍ  ۛۚ وَ مِنَ الَّذِيۡنَ اَشۡرَكُوۡا​​  ۛۚ يَوَدُّ اَحَدُهُمۡ لَوۡ يُعَمَّرُ اَ لۡفَ سَنَةٍ ۚ وَمَا هُوَ بِمُزَحۡزِحِهٖ مِنَ الۡعَذَابِ اَنۡ يُّعَمَّرَ​ؕ وَاللّٰهُ بَصِيۡرٌۢ بِمَا يَعۡمَلُوۡنَ ‏",
     "script": "indopak",
-    "translation": "But they will never wish for it because of what their hands have sent ahead. Allah is All-Aware of the unjust.",
+    "translation": "You shall surely find them the more avid, for life than all other men - even more than the polytheists. Every one of them would love that his life is prolonged for one thousand years. But it will not take him away from punishment that his life is (so) prolonged, and Allah is watchful of what they do.",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-22T11:44:27+00:00"
+    "generated_at": "2026-12-23T11:36:35+00:00"
   }
 }

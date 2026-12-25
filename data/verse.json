@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-24",
-  "verse_key": "2:96",
+  "date": "2026-12-25",
+  "verse_key": "2:97",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 96,
-  "position": 103,
+  "ayah": 97,
+  "position": 104,
   "total": 6236,
-  "arabic": "وَلَتَجِدَنَّهُمۡ اَحۡرَصَ النَّاسِ عَلٰى حَيٰوةٍ  ۛۚ وَ مِنَ الَّذِيۡنَ اَشۡرَكُوۡا​​  ۛۚ يَوَدُّ اَحَدُهُمۡ لَوۡ يُعَمَّرُ اَ لۡفَ سَنَةٍ ۚ وَمَا هُوَ بِمُزَحۡزِحِهٖ مِنَ الۡعَذَابِ اَنۡ يُّعَمَّرَ​ؕ وَاللّٰهُ بَصِيۡرٌۢ بِمَا يَعۡمَلُوۡنَ ‏",
+  "arabic": "قُلۡ مَنۡ كَانَ عَدُوًّا لِّجِبۡرِيۡلَ فَاِنَّهٗ نَزَّلَهٗ عَلٰى قَلۡبِكَ بِاِذۡنِ اللّٰهِ مُصَدِّقًا لِّمَا بَيۡنَ يَدَيۡهِ وَهُدًى وَّبُشۡرٰى لِلۡمُؤۡمِنِيۡنَ‏ ﻿﻿",
   "script": "indopak",
-  "translation": "You shall surely find them the more avid, for life than all other men - even more than the polytheists. Every one of them would love that his life is prolonged for one thousand years. But it will not take him away from punishment that his life is (so) prolonged, and Allah is watchful of what they do.",
+  "translation": "Say, if someone is an enemy to Jibra’īl (Gabriel) (it can by no means degrade him for) it is he who has brought it (the Qur’ān) down upon your heart by the permission of Allah, confirming what has been before it, and a guidance and good tidings to the believers.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-23T11:36:35+00:00",
+  "generated_at": "2026-12-24T11:39:46+00:00",
   "next": {
-    "date": "2026-12-25",
-    "verse_key": "2:97",
+    "date": "2026-12-26",
+    "verse_key": "2:98",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 97,
-    "position": 104,
+    "ayah": 98,
+    "position": 105,
     "total": 6236,
-    "arabic": "قُلۡ مَنۡ كَانَ عَدُوًّا لِّجِبۡرِيۡلَ فَاِنَّهٗ نَزَّلَهٗ عَلٰى قَلۡبِكَ بِاِذۡنِ اللّٰهِ مُصَدِّقًا لِّمَا بَيۡنَ يَدَيۡهِ وَهُدًى وَّبُشۡرٰى لِلۡمُؤۡمِنِيۡنَ‏ ﻿﻿",
+    "arabic": "مَنۡ كَانَ عَدُوًّا لِّلّٰهِ وَمَلٰٓٮِٕکَتِهٖ وَ رُسُلِهٖ وَجِبۡرِيۡلَ وَمِيۡكٰٮلَ فَاِنَّ اللّٰهَ عَدُوٌّ لِّلۡكٰفِرِيۡنَ‏",
     "script": "indopak",
-    "translation": "Say, if someone is an enemy to Jibra’īl (Gabriel) (it can by no means degrade him for) it is he who has brought it (the Qur’ān) down upon your heart by the permission of Allah, confirming what has been before it, and a guidance and good tidings to the believers.",
+    "translation": "If someone is an enemy to Allah, His angels, and His messengers, and to Jibra’īl (Gabriel) and Mīka’īl (Michael), then Allah is enemy to the disbelievers.",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-24T11:39:46+00:00"
+    "generated_at": "2026-12-25T11:37:47+00:00"
   }
 }

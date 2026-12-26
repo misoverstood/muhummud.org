@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-25",
-  "verse_key": "2:97",
+  "date": "2026-12-26",
+  "verse_key": "2:98",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 97,
-  "position": 104,
+  "ayah": 98,
+  "position": 105,
   "total": 6236,
-  "arabic": "قُلۡ مَنۡ كَانَ عَدُوًّا لِّجِبۡرِيۡلَ فَاِنَّهٗ نَزَّلَهٗ عَلٰى قَلۡبِكَ بِاِذۡنِ اللّٰهِ مُصَدِّقًا لِّمَا بَيۡنَ يَدَيۡهِ وَهُدًى وَّبُشۡرٰى لِلۡمُؤۡمِنِيۡنَ‏ ﻿﻿",
+  "arabic": "مَنۡ كَانَ عَدُوًّا لِّلّٰهِ وَمَلٰٓٮِٕکَتِهٖ وَ رُسُلِهٖ وَجِبۡرِيۡلَ وَمِيۡكٰٮلَ فَاِنَّ اللّٰهَ عَدُوٌّ لِّلۡكٰفِرِيۡنَ‏",
   "script": "indopak",
-  "translation": "Say, if someone is an enemy to Jibra’īl (Gabriel) (it can by no means degrade him for) it is he who has brought it (the Qur’ān) down upon your heart by the permission of Allah, confirming what has been before it, and a guidance and good tidings to the believers.",
+  "translation": "If someone is an enemy to Allah, His angels, and His messengers, and to Jibra’īl (Gabriel) and Mīka’īl (Michael), then Allah is enemy to the disbelievers.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-24T11:39:46+00:00",
+  "generated_at": "2026-12-25T11:37:47+00:00",
   "next": {
-    "date": "2026-12-26",
-    "verse_key": "2:98",
+    "date": "2026-12-27",
+    "verse_key": "2:99",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 98,
-    "position": 105,
+    "ayah": 99,
+    "position": 106,
     "total": 6236,
-    "arabic": "مَنۡ كَانَ عَدُوًّا لِّلّٰهِ وَمَلٰٓٮِٕکَتِهٖ وَ رُسُلِهٖ وَجِبۡرِيۡلَ وَمِيۡكٰٮلَ فَاِنَّ اللّٰهَ عَدُوٌّ لِّلۡكٰفِرِيۡنَ‏",
+    "arabic": "وَلَقَدۡ اَنۡزَلۡنَآ اِلَيۡكَ اٰيٰتٍۢ بَيِّنٰتٍ​​ۚ وَمَا يَكۡفُرُ بِهَآ اِلَّا الۡفٰسِقُوۡنَ‏",
     "script": "indopak",
-    "translation": "If someone is an enemy to Allah, His angels, and His messengers, and to Jibra’īl (Gabriel) and Mīka’īl (Michael), then Allah is enemy to the disbelievers.",
+    "translation": "And certainly We have revealed to you clear signs. And no one denies them except the sinful.",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-25T11:37:47+00:00"
+    "generated_at": "2026-12-26T11:04:00+00:00"
   }
 }

@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-27",
-  "verse_key": "2:99",
+  "date": "2026-12-28",
+  "verse_key": "2:100",
   "surah": {
     "number": 2,
     "name_arabic": "البقرة",
     "name_simple": "Al-Baqarah",
     "translated_name": "The Cow"
   },
-  "ayah": 99,
-  "position": 106,
+  "ayah": 100,
+  "position": 107,
   "total": 6236,
-  "arabic": "وَلَقَدۡ اَنۡزَلۡنَآ اِلَيۡكَ اٰيٰتٍۢ بَيِّنٰتٍ​​ۚ وَمَا يَكۡفُرُ بِهَآ اِلَّا الۡفٰسِقُوۡنَ‏",
+  "arabic": "اَوَکُلَّمَا عٰهَدُوۡا عَهۡدًا نَّبَذَهٗ فَرِيۡقٌ مِّنۡهُمۡ​ؕ بَلۡ اَكۡثَرُهُمۡ لَا يُؤۡمِنُوۡنَ‏",
   "script": "indopak",
-  "translation": "And certainly We have revealed to you clear signs. And no one denies them except the sinful.",
+  "translation": "Would it always be that every time they enter into a pact, a group from among them should throw it aside? In fact, most of them do not believe.",
   "translation_source": "Mufti Taqi Usmani",
-  "generated_at": "2026-12-26T11:04:00+00:00",
+  "generated_at": "2026-12-27T11:14:33+00:00",
   "next": {
-    "date": "2026-12-28",
-    "verse_key": "2:100",
+    "date": "2026-12-29",
+    "verse_key": "2:101",
     "surah": {
       "number": 2,
       "name_arabic": "البقرة",
       "name_simple": "Al-Baqarah",
       "translated_name": "The Cow"
     },
-    "ayah": 100,
-    "position": 107,
+    "ayah": 101,
+    "position": 108,
     "total": 6236,
-    "arabic": "اَوَکُلَّمَا عٰهَدُوۡا عَهۡدًا نَّبَذَهٗ فَرِيۡقٌ مِّنۡهُمۡ​ؕ بَلۡ اَكۡثَرُهُمۡ لَا يُؤۡمِنُوۡنَ‏",
+    "arabic": "وَلَمَّا جَآءَهُمۡ رَسُوۡلٌ مِّنۡ عِنۡدِ اللّٰهِ مُصَدِّقٌ لِّمَا مَعَهُمۡ نَبَذَ فَرِيۡقٌ مِّنَ الَّذِيۡنَ اُوۡتُوا الۡكِتٰبَۙ کِتٰبَ اللّٰهِ وَرَآءَ ظُهُوۡرِهِمۡ كَاَنَّهُمۡ لَا يَعۡلَمُوۡنَ‏",
     "script": "indopak",
-    "translation": "Would it always be that every time they enter into a pact, a group from among them should throw it aside? In fact, most of them do not believe.",
+    "translation": "And when a messenger from Allah came to them, confirming what was already with them, some from among the people of the Book threw the Book of Allah behind their backs, as if they did not know.",
     "translation_source": "Mufti Taqi Usmani",
-    "generated_at": "2026-12-27T11:14:33+00:00"
+    "generated_at": "2026-12-28T13:19:49+00:00"
   }
 }
